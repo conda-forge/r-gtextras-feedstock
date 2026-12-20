@@ -3,7 +3,7 @@
 
 package:
   name: r-gtextras
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b8f658d6e83782747323a0214ce28eb1dec6a694bf39318b7bb51c5aa0c077bc
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
